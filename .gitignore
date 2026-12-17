@@ -1,3 +1,4 @@
-plugged/
-autoload/plug.vim
-.netrwhist
+# allowlist: ignore everything, then re-include what is published
+*
+!.gitignore
+!vimrc
