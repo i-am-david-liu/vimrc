@@ -1,0 +1,2 @@
+let b:ale_fixers = ['autoflake', 'remove_trailing_lines', 'trim_whitespace']
+let b:ale_linters = ['flake8']
